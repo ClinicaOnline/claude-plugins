@@ -1,0 +1,13 @@
+{
+  "name": "clinicaonline",
+  "description": "Official ClinicaOnline plugins for Claude",
+  "owner": { "name": "ClinicaOnline", "url": "https://github.com/ClinicaOnline" },
+  "plugins": [
+    {
+      "name": "clinicaonline",
+      "source": "./plugins/clinicaonline",
+      "description": "Operate ClinicaOnline in the browser: find customers, calendar and appointments, visits, vaccines, prescriptions, daily summary.",
+      "category": "productivity"
+    }
+  ]
+}

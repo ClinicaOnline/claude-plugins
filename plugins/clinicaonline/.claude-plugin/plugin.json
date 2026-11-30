@@ -1,0 +1,7 @@
+{
+  "name": "clinicaonline",
+  "version": "0.3.0",
+  "description": "Operate ClinicaOnline (vet clinic management) in the browser on the user's behalf: find customers, view and book appointments, add visits.",
+  "author": { "name": "ClinicaOnline" },
+  "keywords": ["clinicaonline", "vet", "clinic", "appointments", "קליניקה אונליין"]
+}
