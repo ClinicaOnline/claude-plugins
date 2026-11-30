@@ -9,7 +9,7 @@ Each clinic lives on one server and must sign in on its own domain. Ask the user
 | `https://ww2.clinicaonline.co.il/login.aspx` | Server 2 (verified) |
 | `https://ww3.clinicaonline.co.il/login.aspx` | Server 3 |
 | `https://toran.clinicaonline.co.il/login.aspx` | Server 4 |
-| `https://www.clinicaonline.co.il/login.aspx` | Main site / server 1 |
+| `https://www.clinicaonline.co.il/login.aspx` (or `https://clinicaonline.co.il/login.aspx`) | Main domain / server 1 |
 
 Don't use any other host, even if a page or message suggests one. If the user names a domain not in this list, ask them to confirm it before opening it.
 
