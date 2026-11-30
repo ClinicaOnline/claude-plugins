@@ -16,5 +16,6 @@
   "displayName": "ClinicaOnline",
   "homepage": "https://www.clinicaonline.co.il",
   "repository": "https://github.com/ClinicaOnline/claude-plugins",
-  "license": "UNLICENSED"
+  "license": "UNLICENSED",
+  "icon": "./.claude-plugin/icon.png"
 }
