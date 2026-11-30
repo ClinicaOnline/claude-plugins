@@ -14,6 +14,14 @@ Lets Claude operate ClinicaOnline in the browser on the clinic user's behalf. Th
 | `vaccines-prescriptions` | Read/record vaccines (charge / no charge, auto next dose) and write prescriptions |
 | `add-visit` | Record a new visit (reason, findings, diagnosis, treatment, vitals, follow-up); read past visits |
 
+## Install
+
+```
+/plugin install clinicaonline --marketplace ClinicaOnline/claude-plugins
+```
+
+In the Claude app: add the marketplace `ClinicaOnline/claude-plugins` under Plugins, then install `clinicaonline`.
+
 ## Requirements
 
 - Claude with a browser it can drive (Claude in Chrome, or the Claude desktop app's built-in browser).

@@ -1,7 +1,20 @@
 {
   "name": "clinicaonline",
   "version": "0.3.0",
-  "description": "Operate ClinicaOnline (vet clinic management) in the browser on the user's behalf: find customers, view and book appointments, add visits.",
-  "author": { "name": "ClinicaOnline" },
-  "keywords": ["clinicaonline", "vet", "clinic", "appointments", "קליניקה אונליין"]
+  "description": "Operate ClinicaOnline (vet clinic management) in the browser on the user's behalf: find customers, calendar and appointments, visits, new customers and pets, vaccines, prescriptions, daily summary.",
+  "author": {
+    "name": "ClinicaOnline",
+    "url": "https://www.clinicaonline.co.il"
+  },
+  "keywords": [
+    "clinicaonline",
+    "vet",
+    "clinic",
+    "appointments",
+    "קליניקה אונליין"
+  ],
+  "displayName": "ClinicaOnline",
+  "homepage": "https://www.clinicaonline.co.il",
+  "repository": "https://github.com/ClinicaOnline/claude-plugins",
+  "license": "UNLICENSED"
 }
