@@ -1,3 +1,4 @@
-# All changes require review by ClinicaOnline maintainers.
-# Replace with real GitHub usernames or an org team, e.g. @ClinicaOnline/maintainers
-* @ClinicaOnline/maintainers
+# Every change to this repository requires review by a ClinicaOnline maintainer.
+# To move to a team later: create the org team (e.g. @ClinicaOnline/maintainers),
+# give it Write access to this repo, and list it here instead of / alongside the user.
+* @almogk012
