@@ -25,7 +25,7 @@ Signed-in sessions belong to the user. Don't use one to explore parts of the sys
 
 ## 1. Open the site and hand sign-in to the user
 
-1. Ask which address the clinic uses if it is not already known (`ww2` / `ww3` / `toran` / `www` `.clinicaonline.co.il`, or the bare `clinicaonline.co.il`). See `references/navigation.md`. Only those hosts are allowed.
+1. Open `https://www.clinicaonline.co.il/login.aspx`. **Don't ask the user which server or domain they use.** After sign-in the system redirects them to their clinic's server by itself. If the user already has a ClinicaOnline tab open on another allowed host, work there. After the redirect, only the hosts in `references/navigation.md` are allowed.
 2. Open the login page in the browser and tell the user to sign in themselves.
 3. **Never type a username or password, never read one aloud, never store one.** If a page asks for a password at any point (login, the attendance clock "רישום כניסה/יציאה", any confirmation), stop and ask the user to type it.
 4. You know sign-in succeeded when the URL is under `/vetclinic/` and the header shows `שלום לך <username>` with the top menu (יומן קליניקה, תיקי לקוחות, הגדרות, ניהול).
