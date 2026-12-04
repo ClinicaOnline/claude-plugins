@@ -1,6 +1,6 @@
 {
   "name": "clinicaonline",
-  "version": "0.3.0",
+  "version": "0.3.1",
   "description": "Operate ClinicaOnline (vet clinic management) in the browser on the user's behalf: find customers, calendar and appointments, visits, new customers and pets, vaccines, prescriptions, daily summary.",
   "author": {
     "name": "ClinicaOnline",
@@ -16,6 +16,5 @@
   "displayName": "ClinicaOnline",
   "homepage": "https://www.clinicaonline.co.il",
   "repository": "https://github.com/ClinicaOnline/claude-plugins",
-  "license": "UNLICENSED",
-  "icon": "./.claude-plugin/icon.png"
+  "license": "UNLICENSED"
 }
