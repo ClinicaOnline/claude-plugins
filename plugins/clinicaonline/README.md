@@ -34,6 +34,3 @@ In the Claude app: add the marketplace `ClinicaOnline/claude-plugins` under Plug
 - "תקבע תור לרקסי של משפחת לוי ביום שלישי ב-10:00 לחיסון"
 - "תרשום ביקור לרקסי: הגיע עם צליעה ברגל ימין, משקל 24 ק"ג, טמפ' 38.6, אבחנה נקע, ניתן רימדיל"
 
-## Maintainers
-
-Add the other customer domains to `skills/clinica-core/references/navigation.md`.

@@ -11,13 +11,7 @@ Follow `clinica-core` first. This skill only reads, except for **marking a follo
 
 Open **יומן קליניקה**, tab `יומי`, then pick the day in the mini calendar and verify `#LabelSelectedDay` (see appointments). For a range, use `שבועי` per doctor (`היומן של:`).
 
-List the appointments:
-
-```js
-[...document.querySelectorAll('div.one_App')].filter(d=>d.offsetParent && d.id).map(d=>d.innerText.trim())
-```
-
-Each entry reads `HH:MM-HH:MM<customer><insurer?>`. Group them by doctor (one column per doctor in the daily view; use a screenshot to map columns if there are several) and sort by time.
+List the appointment blocks in the grid (see appointments; skip the legend block `מבוטחים`). Each entry reads `HH:MM-HH:MM<customer><insurer?>`. Group them by doctor (one column per doctor in the daily view; use a screenshot to map columns if there are several) and sort by time.
 
 **Status:** each block's status colour or letter follows the legend: מאושר (green), אין תשובה (dark blue), הודעה (purple), לא הגיע (red), הגיע (A), התקבל (orange), סיים טיפול (light green), מומחה (S), ניתוח (O), לקוח אישר (P). "Not confirmed" = no מאושר or לקוח אישר mark. If a status is unclear, hover over the block to read the tooltip rather than single-clicking it.
 
@@ -42,7 +36,7 @@ Click `בצע / רענן` and read the grid: `תאריך · נושא · שם ה�
 
 The customer name opens the file. `לחץ לעריכה` opens the follow-up text for editing.
 
-**Mark a follow-up done:** only when the user asks. Confirm which row (customer, pet, date, subject), then click the icon in `ביצוע` **once**. It changes from `?` (`l_gold.png`) to a check (`c_gold.gif`) and the row turns yellow. Clicking again un-marks it. Verified in production: after `בצע / רענן` the completed follow-up **disappears** from the default list. It shows again (with ✓) only when `כולל מעקבים מבוצעים` is ticked. Use that view to verify.
+**Mark a follow-up done:** only when the user asks. Confirm which row (customer, pet, date, subject), then click the icon in `ביצוע` **once**. It changes from a gold `?` to a gold check mark and the row turns yellow. Clicking again un-marks it. Verified in production: after `בצע / רענן` the completed follow-up **disappears** from the default list. It shows again (with ✓) only when `כולל מעקבים מבוצעים` is ticked. Use that view to verify.
 
 ## 3. Staff tasks (משימות)
 

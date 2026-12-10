@@ -46,7 +46,7 @@ Verified in production:
 Side menu **`מירשמים`**: a list of past prescriptions (date + summary), filtered by date range (`בצע/רענן`).
 
 ### New prescription
-Click **`הוסף מירשם`**. An iframe opens (`forms.aspx?formname=pres&…`) with the clinic letterhead, the doctor, today's date (`date1`) and the owner and pet details prefilled.
+Click **`הוסף מירשם`**. A prescription form opens in a frame with the clinic letterhead, the doctor, today's date (`date1`) and the owner and pet details prefilled.
 
 One drug line (suffix `1`, then `2`, … after `הוסף שורה` / `add1`):
 

@@ -9,7 +9,7 @@ Follow `clinica-core` first. **Always search first** (`find-customer`: by mobile
 
 ## A. New customer
 
-**תיקי לקוחות** → button **`הוספת לקוח`** (top, next to the title). This opens `registerp3vet.aspx?newpatientFromList=1` with the form `פרטי הלקוח`.
+**תיקי לקוחות** → button **`הוספת לקוח`** (top, next to the title). This opens an empty customer file with the form `פרטי הלקוח`.
 
 | Label | Element | Notes |
 |---|---|---|

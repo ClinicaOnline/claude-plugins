@@ -5,7 +5,7 @@ description: Base rules for operating the ClinicaOnline clinic software (קלי�
 
 # ClinicaOnline — core operating rules
 
-ClinicaOnline is an ASP.NET WebForms veterinary clinic system with a Hebrew, right-to-left UI. Work only through the browser, as the signed-in user, with that user's permissions. There is no API to call.
+ClinicaOnline is a WebForms veterinary clinic system with a Hebrew, right-to-left UI. Work only through the browser, as the signed-in user, with that user's permissions. There is no API to call.
 
 ## 0. Consent: ask once per conversation, before the first action
 
@@ -25,19 +25,19 @@ Signed-in sessions belong to the user. Don't use one to explore parts of the sys
 
 ## 1. Open the site and hand sign-in to the user
 
-1. Open `https://www.clinicaonline.co.il/login.aspx`. **Don't ask the user which server or domain they use.** After sign-in the system redirects them to their clinic's server by itself. If the user already has a ClinicaOnline tab open on another allowed host, work there. After the redirect, only the hosts in `references/navigation.md` are allowed.
-2. Open the login page in the browser and tell the user to sign in themselves.
+1. If a signed-in ClinicaOnline tab is already open, work in it.
+2. Otherwise ask the user to open the ClinicaOnline login page in the browser, the same way they always do, and sign in. **Don't ask which server or domain they use.** After sign-in ClinicaOnline moves them to their clinic's server by itself. From then on, stay on that site (see the navigation reference in this skill's `references` folder).
 3. **Never type a username or password, never read one aloud, never store one.** If a page asks for a password at any point (login, the attendance clock "רישום כניסה/יציאה", any confirmation), stop and ask the user to type it.
-4. You know sign-in succeeded when the URL is under `/vetclinic/` and the header shows `שלום לך <username>` with the top menu (יומן קליניקה, תיקי לקוחות, הגדרות, ניהול).
-5. Sessions expire after about 30 idle minutes. If you land back on `login.aspx`, ask the user to sign in again, then resume.
+4. You know sign-in succeeded when the header shows `שלום לך <username>` with the top menu (יומן קליניקה, תיקי לקוחות, הגדרות, ניהול).
+5. Sessions expire after about 30 idle minutes. If you land back on the login page, ask the user to sign in again, then resume.
 
-## 2. Navigate by the menu, not by guessed URLs
+## 2. Navigate by the menu
 
-The top menu items and their pages are listed in `references/navigation.md`. Direct URLs work for top-level screens only. **A customer file (תיק לקוח) opens through a server postback**, so reach it by clicking a customer in search results or by double-clicking an appointment. Never construct a file URL.
+The top menu items are listed in the navigation reference in this skill's `references` folder. Move between screens only by clicking the menu, tabs and links on the page. Never type or build addresses yourself. **A customer file (תיק לקוח) opens through a server postback**, so reach it by clicking a customer in search results or by double-clicking an appointment.
 
 ## 3. Read before you act
 
-- Prefer `get_page_text` / `read_page` / `find` over screenshots. Take a screenshot when layout matters (calendar grid, popups).
+- Prefer reading the page's text and structure over screenshots. Take a screenshot when layout matters (calendar grid, popups).
 - After every navigation, confirm you are where you think: page title (e.g. `יומן קליניקה`, `ניהול תיקי לקוחות`, `תיק לקוח <n>`), and on the calendar the selected-day label (`#LabelSelectedDay`, e.g. `יום ג 01/12/2026`).
 - Dates are `dd/MM/yyyy`, times are 24h `HH:mm`. The week starts on Sunday (יום א).
 

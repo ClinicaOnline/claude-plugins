@@ -9,7 +9,7 @@ Follow `clinica-core` first: the user must be signed in.
 
 ## 1. Search
 
-Go to **תיקי לקוחות** (`/vetclinic/therapists/patientlistvet.aspx`). At the top, under `ניהול תיקי לקוחות`:
+Go to **תיקי לקוחות** from the top menu. At the top, under `ניהול תיקי לקוחות`:
 
 1. **Search type**: dropdown `selectType` (id ends with `_selectType`). Pick by what the user gave you:
 
@@ -42,7 +42,7 @@ The results grid (`רשימת לקוחות` tab) has the columns: מס' לקוח
 
 ## 3. Open the customer file
 
-Click the customer's **name** in the results row. This opens `registerp3vet.aspx` through a postback. Then:
+Click the customer's **name** in the results row. This opens the customer file through a postback. Then:
 
 1. Wait about 3 seconds. If a modal message appears (for example `רופא מפנה: ...`), read it and close it with `סגור`.
 2. Confirm the header shows `תיק לקוח <number>` and the right name.
