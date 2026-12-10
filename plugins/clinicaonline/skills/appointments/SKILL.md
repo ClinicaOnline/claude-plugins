@@ -5,7 +5,7 @@ description: View, find and book appointments in the ClinicaOnline clinic calend
 
 # Appointments — clinic calendar
 
-Follow `clinica-core` first. Open **יומן קליניקה** (`/vetclinic/managersA/newcalander.aspx`).
+Follow `clinica-core` first. Open **יומן קליניקה** from the top menu.
 
 ## Calendar layout
 
@@ -17,12 +17,7 @@ Follow `clinica-core` first. Open **יומן קליניקה** (`/vetclinic/manag
 
 ## Read the schedule
 
-Each appointment is a `div` with class `one_App` (numeric id = EventID). Its text is `HH:MM-HH:MMname`. To list the day's appointments:
-
-```js
-[...document.querySelectorAll('div.one_App')].filter(d=>d.offsetParent && d.id).map(d=>d.innerText.trim())
-```
-(The `d.id` filter drops the colour-legend block `מבוטחים`, which shares the class. A hatched background (`insured-bg`) marks an insured customer.)
+Each appointment is a block in the grid (class `one_App`, with a numeric id that is the EventID). Its text reads `HH:MM-HH:MM` followed by the customer name and the insurer, if any. Read the visible blocks from the page text or structure. Skip the colour-legend block `מבוטחים`, which looks like an appointment but has no id. A hatched background (`insured-bg`) marks an insured customer.
 
 Grey rows mean outside the doctor's working hours, but the system still allows booking there. If the user asks for a grey slot, mention that it's outside working hours and proceed if they confirm.
 
@@ -59,7 +54,7 @@ Hovering shows details. A **single click** opens the appointment popup for editi
 3. **Confirm with the user before saving**, in one short block:
    > תור ל**{customer}** – **{pet}**, **{day dd/MM/yyyy} {from}–{to}**, אצל **{doctor}**, סוג: {type}. נושא: {notes}. **הלקוח יקבל תזכורת** (or: no reminder).
 4. Click `אישור` (`submit-event`). **Target it by id or `find` ref, not by coordinates.** The popup grows after a customer is picked (pet row added), so the buttons move.
-   - Success (verified in production): the popup **closes by itself** and a new block appears in the grid, e.g. `20:15-20:30אלמוג sms onlyמרפאט` (time, customer, then the insurer if any). Some setups show `הפגישה נרשמה ביומנך.` in the popup first. Close it with `סגור`. **Always verify** by re-reading the `div.one_App` blocks (ignore the legend block with an empty id) and checking that a block with the requested time and customer exists.
+   - Success (verified in production): the popup **closes by itself** and a new block appears in the grid, e.g. `20:15-20:30אלמוג sms onlyמרפאט` (time, customer, then the insurer if any). Some setups show `הפגישה נרשמה ביומנך.` in the popup first. Close it with `סגור`. **Always verify** by re-reading the appointment blocks (ignore the legend block) and checking that a block with the requested time and customer exists.
    - `תאריך זה כבר עבר. להמשיך` → the date is in the past. **Stop and ask the user.** Never click `כן?` on your own.
    - A duplicate-phone or validation message → report it as is.
    - If a no-show warning appears (`הלקוח מסומן כבעייתי - לא מגיע לתורים!`), tell the user before saving.
